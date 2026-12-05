@@ -1,0 +1,545 @@
+fileFormatVersion: 2
+guid: 6cb03df194a2eac46a5c0fac836e1392
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7197207409728594322
+    second: jardinier_saut_0
+  - first:
+      213: 2502354277304508932
+    second: jardinier_saut_1
+  - first:
+      213: 4296646630780025197
+    second: jardinier_saut_2
+  - first:
+      213: -7067001033755705934
+    second: jardinier_saut_3
+  - first:
+      213: 7742203310831375764
+    second: jardinier_saut_4
+  - first:
+      213: 2111708094903914487
+    second: jardinier_saut_5
+  - first:
+      213: -9051320895282515770
+    second: jardinier_saut_6
+  - first:
+      213: 4318496758054874597
+    second: jardinier_saut_7
+  - first:
+      213: 2338370111661336576
+    second: jardinier_saut_8
+  - first:
+      213: -410686520777622992
+    second: jardinier_saut_9
+  - first:
+      213: -5258203310916900761
+    second: jardinier_saut_10
+  - first:
+      213: -8520536183090095522
+    second: jardinier_saut_11
+  - first:
+      213: 4245427073271837867
+    second: jardinier_saut_12
+  - first:
+      213: 2195375001566890188
+    second: jardinier_saut_13
+  - first:
+      213: -2430005306256805019
+    second: jardinier_saut_14
+  - first:
+      213: -2077210000886315282
+    second: jardinier_saut_15
+  - first:
+      213: 6276243812692085569
+    second: jardinier_saut_16
+  - first:
+      213: -2195232806717686750
+    second: jardinier_saut_17
+  - first:
+      213: 6952775183661230770
+    second: jardinier_saut_18
+  - first:
+      213: 3695526967573787522
+    second: jardinier_saut_19
+  - first:
+      213: -117799214538945423
+    second: jardinier_saut_20
+  - first:
+      213: -4760238195606991812
+    second: jardinier_saut_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 260
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: jardinier_saut_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 683
+        width: 307
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291aea7b10e91e360800000000000000
+      internalID: 7197207409728594322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jardinier_saut_1
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 683
+        width: 307
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4022ae805f52ab220800000000000000
+      internalID: 2502354277304508932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jardinier_saut_2
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 683
+        width: 278
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 31, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69b5099851c0ab30800000000000000
+      internalID: 4296646630780025197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jardinier_saut_3
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 683
+        width: 307
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd3cab9008fced90800000000000000
+      internalID: -7067001033755705934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jardinier_saut_4
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 683
+        width: 307
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49515f824e4d17b60800000000000000
+      internalID: 7742203310831375764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jardinier_saut_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 342
+        width: 307
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff8012f25b4e4d10800000000000000
+      internalID: 2111708094903914487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jardinier_saut_6
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 342
+        width: 307
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c07d980a9f336280800000000000000
+      internalID: -9051320895282515770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jardinier_saut_7
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 342
+        width: 307
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed698bcbe16eeb30800000000000000
+      internalID: 4318496758054874597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jardinier_saut_8
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 342
+        width: 307
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008e6f23a3f837020800000000000000
+      internalID: 2338370111661336576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jardinier_saut_9
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 342
+        width: 307
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a320709c2fc4af0800000000000000
+      internalID: -410686520777622992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jardinier_saut_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 307
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768e308a2fb1707b0800000000000000
+      internalID: -5258203310916900761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jardinier_saut_11
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 1
+        width: 307
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a5d073c79f0c980800000000000000
+      internalID: -8520536183090095522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jardinier_saut_12
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 1
+        width: 307
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4b13e0e69caea30800000000000000
+      internalID: 4245427073271837867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jardinier_saut_13
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 1
+        width: 307
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8ca2daee9877e10800000000000000
+      internalID: 2195375001566890188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jardinier_saut_14
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1
+        width: 307
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563bf367c03e64ed0800000000000000
+      internalID: -2430005306256805019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 59f883889e4d17d468ca5a03454e9b8a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":3.0},"gridSpriteSize":{"x":307.0,"y":341.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      jardinier_saut_0: 7197207409728594322
+      jardinier_saut_1: 2502354277304508932
+      jardinier_saut_10: -5258203310916900761
+      jardinier_saut_11: -8520536183090095522
+      jardinier_saut_12: 4245427073271837867
+      jardinier_saut_13: 2195375001566890188
+      jardinier_saut_14: -2430005306256805019
+      jardinier_saut_2: 4296646630780025197
+      jardinier_saut_3: -7067001033755705934
+      jardinier_saut_4: 7742203310831375764
+      jardinier_saut_5: 2111708094903914487
+      jardinier_saut_6: -9051320895282515770
+      jardinier_saut_7: 4318496758054874597
+      jardinier_saut_8: 2338370111661336576
+      jardinier_saut_9: -410686520777622992
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

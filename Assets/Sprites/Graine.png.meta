@@ -1,0 +1,671 @@
+fileFormatVersion: 2
+guid: ffabc39a314083b439296e8567856912
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4848139742212232990
+    second: Graine_0
+  - first:
+      213: -7884732172357670005
+    second: Graine_1
+  - first:
+      213: -7061023917987677623
+    second: Graine_2
+  - first:
+      213: -8767347222486077654
+    second: Graine_3
+  - first:
+      213: -8120412144954367567
+    second: Graine_4
+  - first:
+      213: -8795864473687921193
+    second: Graine_5
+  - first:
+      213: 8663943475717907674
+    second: Graine_6
+  - first:
+      213: 6905182391953905774
+    second: Graine_7
+  - first:
+      213: -4301953588513078850
+    second: Graine_8
+  - first:
+      213: -819408766435431414
+    second: Graine_9
+  - first:
+      213: 6498536087605483406
+    second: Graine_10
+  - first:
+      213: -5306582916875679279
+    second: Graine_11
+  - first:
+      213: -650871906899818904
+    second: Graine_12
+  - first:
+      213: 2563660860425906826
+    second: Graine_13
+  - first:
+      213: -1451601431994607862
+    second: Graine_14
+  - first:
+      213: 1247244995539227774
+    second: Graine_15
+  - first:
+      213: 8114524254378561161
+    second: Graine_16
+  - first:
+      213: -3458184167534560067
+    second: Graine_17
+  - first:
+      213: 3079503178343493951
+    second: Graine_18
+  - first:
+      213: 2749898254503808652
+    second: Graine_19
+  - first:
+      213: -6153071146054165944
+    second: Graine_20
+  - first:
+      213: -5072060546304866460
+    second: Graine_21
+  - first:
+      213: 4134959332787610851
+    second: Graine_22
+  - first:
+      213: 6049060672774113424
+    second: Graine_23
+  - first:
+      213: -1320357050989589784
+    second: Graine_24
+  - first:
+      213: -5094626849431787842
+    second: Graine_25
+  - first:
+      213: -5511103798212092563
+    second: Graine_26
+  - first:
+      213: -8189318516390697326
+    second: Graine_27
+  - first:
+      213: 338824318358577727
+    second: Graine_28
+  - first:
+      213: 399592953279147546
+    second: Graine_29
+  - first:
+      213: 7793751800400392664
+    second: Graine_30
+  - first:
+      213: -3468931552584231440
+    second: Graine_31
+  - first:
+      213: 1396730708862588165
+    second: Graine_32
+  - first:
+      213: -4166422511288362041
+    second: Graine_33
+  - first:
+      213: 5217684039518084445
+    second: Graine_34
+  - first:
+      213: 8757612996405462677
+    second: Graine_35
+  - first:
+      213: -6098257890760963788
+    second: Graine_36
+  - first:
+      213: 2889203666733776448
+    second: Graine_37
+  - first:
+      213: 6388980585108033577
+    second: Graine_38
+  - first:
+      213: -4125434643358063396
+    second: Graine_39
+  - first:
+      213: 6047418247026542500
+    second: Graine_40
+  - first:
+      213: -311103724419312174
+    second: Graine_41
+  - first:
+      213: 1247614602966150633
+    second: Graine_42
+  - first:
+      213: -5400397138458996000
+    second: Graine_43
+  - first:
+      213: 6609542989958433827
+    second: Graine_44
+  - first:
+      213: -811579690091894988
+    second: Graine_45
+  - first:
+      213: -8288449788389732929
+    second: Graine_46
+  - first:
+      213: -1637373255135216640
+    second: Graine_47
+  - first:
+      213: -2536395112673486313
+    second: Graine_48
+  - first:
+      213: 3948281513683693611
+    second: Graine_49
+  - first:
+      213: -5673110580219799719
+    second: Graine_50
+  - first:
+      213: -5413085224216640248
+    second: Graine_51
+  - first:
+      213: -3691756573556981723
+    second: Graine_52
+  - first:
+      213: -5851895666808846579
+    second: Graine_53
+  - first:
+      213: 751403232923133267
+    second: Graine_54
+  - first:
+      213: 6765945420386281064
+    second: Graine_55
+  - first:
+      213: -1804334919016557354
+    second: Graine_56
+  - first:
+      213: 6796032739286466668
+    second: Graine_57
+  - first:
+      213: -394792745423487660
+    second: Graine_58
+  - first:
+      213: 3038928697376846913
+    second: Graine_59
+  - first:
+      213: 8207044440195239816
+    second: Graine_60
+  - first:
+      213: 5482283443124810410
+    second: Graine_61
+  - first:
+      213: -7110815181365927372
+    second: Graine_62
+  - first:
+      213: -142358083614584121
+    second: Graine_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Graine_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 648
+        width: 323
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e86cfb4792f7bcb0800000000000000
+      internalID: -4848139742212232990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_1
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 648
+        width: 323
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8be6854dddc39290800000000000000
+      internalID: -7884732172357670005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_2
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 648
+        width: 323
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94abec15824320e90800000000000000
+      internalID: -7061023917987677623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_3
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 648
+        width: 323
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2fa53d0720245680800000000000000
+      internalID: -8767347222486077654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_4
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 648
+        width: 323
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b12a3e8d208e4f80800000000000000
+      internalID: -8120412144954367567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 325
+        width: 323
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd6a591ddfcee580800000000000000
+      internalID: -8795864473687921193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_6
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 325
+        width: 323
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4aa3800b28c3870800000000000000
+      internalID: 8663943475717907674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_7
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 325
+        width: 323
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68d1bddcc224df50800000000000000
+      internalID: 6905182391953905774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_8
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 325
+        width: 323
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1067401046c44c0800000000000000
+      internalID: -4301953588513078850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_9
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 325
+        width: 323
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c66ce7110e0a4f0800000000000000
+      internalID: -819408766435431414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 323
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8718c514207f2a50800000000000000
+      internalID: 6498536087605483406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_11
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 2
+        width: 323
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9087cd3fa3b56b0800000000000000
+      internalID: -5306582916875679279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_12
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 2
+        width: 323
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86684faf273a7f6f0800000000000000
+      internalID: -650871906899818904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_13
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 2
+        width: 323
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a224e38f3f39320800000000000000
+      internalID: 2563660860425906826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_14
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 2
+        width: 323
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0753824030eadbe0800000000000000
+      internalID: -1451601431994607862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 322af3321f1d0114aa8635faf34c7ae8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":3.0},"gridSpriteSize":{"x":323.0,"y":323.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Graine_0: -4848139742212232990
+      Graine_1: -7884732172357670005
+      Graine_10: 6498536087605483406
+      Graine_11: -5306582916875679279
+      Graine_12: -650871906899818904
+      Graine_13: 2563660860425906826
+      Graine_14: -1451601431994607862
+      Graine_2: -7061023917987677623
+      Graine_3: -8767347222486077654
+      Graine_4: -8120412144954367567
+      Graine_5: -8795864473687921193
+      Graine_6: 8663943475717907674
+      Graine_7: 6905182391953905774
+      Graine_8: -4301953588513078850
+      Graine_9: -819408766435431414
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

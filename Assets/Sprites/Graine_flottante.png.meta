@@ -1,0 +1,566 @@
+fileFormatVersion: 2
+guid: c0ee0e59733341d45b41556788558f08
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3981954824427186266
+    second: Golden Seed Magic Sprite Sheet_0
+  - first:
+      213: 2227802478519156122
+    second: Golden Seed Magic Sprite Sheet_1
+  - first:
+      213: 2623910696942192562
+    second: Golden Seed Magic Sprite Sheet_2
+  - first:
+      213: 2325046010889269916
+    second: Golden Seed Magic Sprite Sheet_3
+  - first:
+      213: 2107225953910784065
+    second: Golden Seed Magic Sprite Sheet_4
+  - first:
+      213: 2208169044494022577
+    second: Golden Seed Magic Sprite Sheet_5
+  - first:
+      213: -8260874673320041139
+    second: Golden Seed Magic Sprite Sheet_6
+  - first:
+      213: 1612399724034566227
+    second: Golden Seed Magic Sprite Sheet_7
+  - first:
+      213: -1902971725910224117
+    second: Golden Seed Magic Sprite Sheet_8
+  - first:
+      213: 3706124390930085384
+    second: Golden Seed Magic Sprite Sheet_9
+  - first:
+      213: 8070910577319299844
+    second: Golden Seed Magic Sprite Sheet_10
+  - first:
+      213: 6344417000623560704
+    second: Golden Seed Magic Sprite Sheet_11
+  - first:
+      213: -312597759715460474
+    second: Golden Seed Magic Sprite Sheet_12
+  - first:
+      213: -1399101564582945532
+    second: Golden Seed Magic Sprite Sheet_13
+  - first:
+      213: -3073985144935457289
+    second: Golden Seed Magic Sprite Sheet_14
+  - first:
+      213: 6235085425287382528
+    second: Golden Seed Magic Sprite Sheet_15
+  - first:
+      213: -5996274243762766586
+    second: Golden Seed Magic Sprite Sheet_16
+  - first:
+      213: -3496483497108565843
+    second: Golden Seed Magic Sprite Sheet_17
+  - first:
+      213: 7338359484912076640
+    second: Golden Seed Magic Sprite Sheet_18
+  - first:
+      213: 1780263710855549593
+    second: Golden Seed Magic Sprite Sheet_19
+  - first:
+      213: -2722372406223904050
+    second: Golden Seed Magic Sprite Sheet_20
+  - first:
+      213: 4665153448472406602
+    second: Golden Seed Magic Sprite Sheet_21
+  - first:
+      213: 1278607195304951251
+    second: Golden Seed Magic Sprite Sheet_22
+  - first:
+      213: 5109379623423345210
+    second: Golden Seed Magic Sprite Sheet_23
+  - first:
+      213: -2055084603872520312
+    second: Golden Seed Magic Sprite Sheet_24
+  - first:
+      213: -383515765765882193
+    second: Golden Seed Magic Sprite Sheet_25
+  - first:
+      213: 1434733788374704741
+    second: Golden Seed Magic Sprite Sheet_26
+  - first:
+      213: -1720928834551839868
+    second: Golden Seed Magic Sprite Sheet_27
+  - first:
+      213: 4034565036913604898
+    second: Golden Seed Magic Sprite Sheet_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Graine_flottante_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 648
+        width: 324
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5667a797e2ff9164b8033e5454a9db1d
+      internalID: -1586298899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_flottante_1
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 648
+        width: 324
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82951397dd942df41b4d60100f00378c
+      internalID: -1508732016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_flottante_2
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 648
+        width: 324
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4b056c70b8d3174d9c3f565024cda7f
+      internalID: 840540706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_flottante_3
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 648
+        width: 324
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e090ef3cc6750843a3f4fe940f7ce48
+      internalID: 1971575160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_flottante_4
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 648
+        width: 324
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a35c749e14bb3464eaa279178329c53d
+      internalID: -349080995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_flottante_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 325
+        width: 324
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0af6ad03e64c99b4c8a0ca6d6936fdd0
+      internalID: 287762852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_flottante_6
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 325
+        width: 324
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adfdf7de0ff49f94192358c680d2c2ce
+      internalID: 658873191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_flottante_7
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 325
+        width: 324
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd001ff5ed0b85144b1876ff06995cae
+      internalID: 1667028870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_flottante_8
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 325
+        width: 324
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 317576d5ea89fe2429aa001ff1b9bd56
+      internalID: -578863436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_flottante_9
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 325
+        width: 324
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81329f158df08df428661188fb697c59
+      internalID: 1872331973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_flottante_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 324
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 473bb8f468eec8a41b480c8657420b8a
+      internalID: -623660230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_flottante_11
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 2
+        width: 324
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2a3cdb075ae40e44ae99056f70b7777
+      internalID: -1430381078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_flottante_12
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 2
+        width: 324
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f90c928aef5d3f48acc9c2decb043af
+      internalID: 986256948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_flottante_13
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 2
+        width: 324
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b005e47b0eaccf54986ecc246a62639f
+      internalID: 1293433476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Graine_flottante_14
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 2
+        width: 324
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a12d1cd4ee363044982fa9c8a40e897
+      internalID: -1752005048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 51df79f0f0acb194a9e40037f73087df
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":3.0},"gridSpriteSize":{"x":324.0,"y":323.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Graine_flottante_0: -1586298899
+      Graine_flottante_1: -1508732016
+      Graine_flottante_10: -623660230
+      Graine_flottante_11: -1430381078
+      Graine_flottante_12: 986256948
+      Graine_flottante_13: 1293433476
+      Graine_flottante_14: -1752005048
+      Graine_flottante_2: 840540706
+      Graine_flottante_3: 1971575160
+      Graine_flottante_4: -349080995
+      Graine_flottante_5: 287762852
+      Graine_flottante_6: 658873191
+      Graine_flottante_7: 1667028870
+      Graine_flottante_8: -578863436
+      Graine_flottante_9: 1872331973
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
