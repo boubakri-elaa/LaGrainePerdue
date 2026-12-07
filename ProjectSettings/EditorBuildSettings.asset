@@ -8,5 +8,11 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Maison.unity
+    guid: 15f39f98c20bd8949b5701277eaf9514
+  - enabled: 1
+    path: Assets/Scenes/Marche.unity
+    guid: 1b3295c7ad204a94fa72267da05786d6
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

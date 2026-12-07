@@ -10,12 +10,14 @@ public class PlayerMovement : MonoBehaviour
     public float dureeJoie = 1.5f;
     public float dureeBravo = 2f;
 
-    public GameObject texteGuide;
-    public GameObject texteEchec;
-    public GameObject texteBravo;
-    public AudioClip sonSaut; 
+    public GameObject texteGuide;     // optionnel
+    public GameObject texteEchec;     // optionnel
+    public GameObject texteBravo;     // optionnel
+    public AudioClip sonSaut;
     public AudioClip sonJoie;
-    public AudioClip sonEchec;       // glisse le son d'échec ici        
+    public AudioClip sonEchec;
+
+    public string sceneSuivante = "Marche";   // scène chargée après Celebrer()
 
     Rigidbody2D rb;
     AudioSource audioSrc;
@@ -34,9 +36,25 @@ public class PlayerMovement : MonoBehaviour
         audioSrc = GetComponent<AudioSource>();
         departJardinier = transform.position;
 
-        texteGuide.SetActive(true);
-        texteEchec.SetActive(false);
-        texteBravo.SetActive(false);
+        Montrer(texteGuide, true);
+        Montrer(texteEchec, false);
+        Montrer(texteBravo, false);
+    }
+
+    void Montrer(GameObject objet, bool actif)
+    {
+        if (objet != null) objet.SetActive(actif);
+    }
+
+    void Jouer(AudioClip son)
+    {
+        if (audioSrc != null && son != null) audioSrc.PlayOneShot(son);
+    }
+
+    // Appelé par le vendeur (ou autre) pour figer / libérer le jardinier
+    public void Bloquer(bool bloquer)
+    {
+        occupe = bloquer;
     }
 
     void Update()
@@ -65,7 +83,7 @@ public class PlayerMovement : MonoBehaviour
         if (demandeSaut && auSol)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, forceSaut);
-            audioSrc.PlayOneShot(sonSaut);
+            Jouer(sonSaut);
             auSol = false;
         }
 
@@ -114,21 +132,21 @@ public class PlayerMovement : MonoBehaviour
     }
 
     IEnumerator ChocEtRetour()
-{
-    occupe = true;
-    anim.SetBool("enSaut", false);
-    anim.SetBool("marche", false);
-    anim.SetBool("pousse", false);
-    texteGuide.SetActive(false);
-    texteEchec.SetActive(true);
-    anim.SetTrigger("triste");
-    audioSrc.PlayOneShot(sonEchec);
+    {
+        occupe = true;
+        anim.SetBool("enSaut", false);
+        anim.SetBool("marche", false);
+        anim.SetBool("pousse", false);
+        Montrer(texteGuide, false);
+        Montrer(texteEchec, true);
+        anim.SetTrigger("triste");
+        Jouer(sonEchec);
 
-    yield return new WaitForSeconds(dureeTriste);
+        yield return new WaitForSeconds(dureeTriste);
 
-    // Recharge la scène : carton, boutons et graine reviennent à leur état de départ
-    SceneManager.LoadScene(SceneManager.GetActiveScene().name);
-}
+        // Recharge la scène : tout revient à son état de départ
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
 
     IEnumerator JoieEtBravo()
     {
@@ -137,16 +155,16 @@ public class PlayerMovement : MonoBehaviour
         anim.SetBool("marche", false);
         anim.SetBool("pousse", false);
         anim.SetBool("enSaut", false);
-        texteGuide.SetActive(false);
+        Montrer(texteGuide, false);
         anim.SetTrigger("joie");
-        audioSrc.PlayOneShot(sonJoie);
+        Jouer(sonJoie);
 
         yield return new WaitForSeconds(dureeJoie);
 
-        texteBravo.SetActive(true);
+        Montrer(texteBravo, true);
 
         yield return new WaitForSeconds(dureeBravo);
 
-        SceneManager.LoadScene("Marche");
+        SceneManager.LoadScene(sceneSuivante);
     }
 }

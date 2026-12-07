@@ -1,0 +1,1187 @@
+fileFormatVersion: 2
+guid: b0bb5d0d2f43c704ba1c4f35fa691313
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8925583579893027806
+    second: potion_versee_0
+  - first:
+      213: 6477330952658880803
+    second: potion_versee_1
+  - first:
+      213: 6731850728484095168
+    second: potion_versee_2
+  - first:
+      213: -3926724668900967016
+    second: potion_versee_3
+  - first:
+      213: -911512733957666083
+    second: potion_versee_4
+  - first:
+      213: -8471663309453077247
+    second: potion_versee_5
+  - first:
+      213: -6787894806637020204
+    second: potion_versee_6
+  - first:
+      213: -1033249854425757033
+    second: potion_versee_7
+  - first:
+      213: 7016140946663249603
+    second: potion_versee_8
+  - first:
+      213: 8982179736407681113
+    second: potion_versee_9
+  - first:
+      213: 7998931213820824744
+    second: potion_versee_10
+  - first:
+      213: -1850466499106361969
+    second: potion_versee_11
+  - first:
+      213: -989646755495714845
+    second: potion_versee_12
+  - first:
+      213: -605546935104306626
+    second: potion_versee_13
+  - first:
+      213: 661851976926293056
+    second: potion_versee_14
+  - first:
+      213: 3020477133244563327
+    second: potion_versee_15
+  - first:
+      213: 3958696659399988991
+    second: potion_versee_16
+  - first:
+      213: 6212417726191736725
+    second: potion_versee_17
+  - first:
+      213: -7980474665599916021
+    second: potion_versee_18
+  - first:
+      213: -7605363909874276376
+    second: potion_versee_19
+  - first:
+      213: 4765040799710995131
+    second: potion_versee_20
+  - first:
+      213: 750691206478274322
+    second: potion_versee_21
+  - first:
+      213: 5632548132962328368
+    second: potion_versee_22
+  - first:
+      213: 5098372890656991638
+    second: potion_versee_23
+  - first:
+      213: 4459258220617057958
+    second: potion_versee_24
+  - first:
+      213: -5455051086029494902
+    second: potion_versee_25
+  - first:
+      213: 1236840670692345328
+    second: potion_versee_26
+  - first:
+      213: -5734177741878176278
+    second: potion_versee_27
+  - first:
+      213: 2930772625956268275
+    second: potion_versee_28
+  - first:
+      213: -4556247061396631975
+    second: potion_versee_29
+  - first:
+      213: 7076896097012794340
+    second: potion_versee_30
+  - first:
+      213: -2420048363043365326
+    second: potion_versee_31
+  - first:
+      213: -1451255676017566339
+    second: potion_versee_32
+  - first:
+      213: -9178676435483267738
+    second: potion_versee_33
+  - first:
+      213: 7724379651821534136
+    second: potion_versee_34
+  - first:
+      213: -7977361914923619877
+    second: potion_versee_35
+  - first:
+      213: 4552465661201752183
+    second: potion_versee_36
+  - first:
+      213: -1692564786883865025
+    second: potion_versee_37
+  - first:
+      213: 7111042992656682126
+    second: potion_versee_38
+  - first:
+      213: -5790346093738069384
+    second: potion_versee_39
+  - first:
+      213: -3282024142349207618
+    second: potion_versee_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: potion_versee_0
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 242
+        height: 287
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed35594e9fa0edb70800000000000000
+      internalID: 8925583579893027806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_1
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 125
+        width: 160
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32900edde2a14e950800000000000000
+      internalID: 6477330952658880803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_2
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 242
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4cf3812965c6d50800000000000000
+      internalID: 6731850728484095168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_3
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 239
+        width: 57
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89df463e7b87189c0800000000000000
+      internalID: -3926724668900967016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_4
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 221
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda45347ff7a953f0800000000000000
+      internalID: -911512733957666083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_5
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 219
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105d657da1b9e6a80800000000000000
+      internalID: -8471663309453077247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_6
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 219
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db7ead13ad8cc1a0800000000000000
+      internalID: -6787894806637020204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_7
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 204
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a8ab65bb829a1f0800000000000000
+      internalID: -1033249854425757033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_8
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 176
+        width: 52
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c69fe394075e5160800000000000000
+      internalID: 7016140946663249603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_9
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 223
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958aa4171ec17ac70800000000000000
+      internalID: 8982179736407681113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_10
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 170
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac039e0f89e10f60800000000000000
+      internalID: 7998931213820824744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_11
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 141
+        width: 96
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d2104f582d156e0800000000000000
+      internalID: -1850466499106361969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_12
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 178
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef5f8de4811442f0800000000000000
+      internalID: -989646755495714845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_13
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 115
+        width: 66
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e320846554aa897f0800000000000000
+      internalID: -605546935104306626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_14
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 179
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ce49acdde5f2900800000000000000
+      internalID: 661851976926293056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_15
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 161
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f7b3313f3eae920800000000000000
+      internalID: 3020477133244563327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_16
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 172
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6df0d33ad10f630800000000000000
+      internalID: 3958696659399988991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_17
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 134
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5979ff5d101f63650800000000000000
+      internalID: 6212417726191736725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_18
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 138
+        width: 24
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08a9e1f298af3190800000000000000
+      internalID: -7980474665599916021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_19
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 78
+        width: 58
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e72e54a1d1547690800000000000000
+      internalID: -7605363909874276376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_20
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 133
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2640f6c53d02240800000000000000
+      internalID: 4765040799710995131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_21
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 124
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f952accadfa6a00800000000000000
+      internalID: 750691206478274322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_22
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 100
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f52853fa4da2e40800000000000000
+      internalID: 5632548132962328368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_23
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 105
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6996718b12f01c640800000000000000
+      internalID: 5098372890656991638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_24
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 71
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6ce99b9b772ed30800000000000000
+      internalID: 4459258220617057958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_25
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 72
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a856a9970f3cb44b0800000000000000
+      internalID: -5455051086029494902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_26
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 60
+        width: 60
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f58f5479042a2110800000000000000
+      internalID: 1236840670692345328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_27
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 60
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5566889bb1c60b0800000000000000
+      internalID: -5734177741878176278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_28
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 0
+        width: 121
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8ef87ec223ca820800000000000000
+      internalID: 2930772625956268275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_29
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 63
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e498c0075f4c0c0800000000000000
+      internalID: -4556247061396631975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_30
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 62
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3cbc6518f263260800000000000000
+      internalID: 7076896097012794340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_31
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 36
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ed885f5d24a6ed0800000000000000
+      internalID: -2420048363043365326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_32
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 0
+        width: 115
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d14b8d6aa1cdbe0800000000000000
+      internalID: -1451255676017566339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_33
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 48
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d65c2a96ace9080800000000000000
+      internalID: -9178676435483267738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_34
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 0
+        width: 102
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbf3192e52823b60800000000000000
+      internalID: 7724379651821534136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_35
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 36
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd96f30ba97ba4190800000000000000
+      internalID: -7977361914923619877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_36
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 17
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770281c166b9d2f30800000000000000
+      internalID: 4552465661201752183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_37
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36d37e3b4dc288e0800000000000000
+      internalID: -1692564786883865025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_38
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 14
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c05d70def7fa260800000000000000
+      internalID: 7111042992656682126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_39
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 23
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872fb2408ee84afa0800000000000000
+      internalID: -5790346093738069384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: potion_versee_40
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 16
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7f4037e68e372d0800000000000000
+      internalID: -3282024142349207618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 92ef96ef4cb399a4e8f11bc4f00c5cba
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      potion_versee_0: 8925583579893027806
+      potion_versee_1: 6477330952658880803
+      potion_versee_10: 7998931213820824744
+      potion_versee_11: -1850466499106361969
+      potion_versee_12: -989646755495714845
+      potion_versee_13: -605546935104306626
+      potion_versee_14: 661851976926293056
+      potion_versee_15: 3020477133244563327
+      potion_versee_16: 3958696659399988991
+      potion_versee_17: 6212417726191736725
+      potion_versee_18: -7980474665599916021
+      potion_versee_19: -7605363909874276376
+      potion_versee_2: 6731850728484095168
+      potion_versee_20: 4765040799710995131
+      potion_versee_21: 750691206478274322
+      potion_versee_22: 5632548132962328368
+      potion_versee_23: 5098372890656991638
+      potion_versee_24: 4459258220617057958
+      potion_versee_25: -5455051086029494902
+      potion_versee_26: 1236840670692345328
+      potion_versee_27: -5734177741878176278
+      potion_versee_28: 2930772625956268275
+      potion_versee_29: -4556247061396631975
+      potion_versee_3: -3926724668900967016
+      potion_versee_30: 7076896097012794340
+      potion_versee_31: -2420048363043365326
+      potion_versee_32: -1451255676017566339
+      potion_versee_33: -9178676435483267738
+      potion_versee_34: 7724379651821534136
+      potion_versee_35: -7977361914923619877
+      potion_versee_36: 4552465661201752183
+      potion_versee_37: -1692564786883865025
+      potion_versee_38: 7111042992656682126
+      potion_versee_39: -5790346093738069384
+      potion_versee_4: -911512733957666083
+      potion_versee_40: -3282024142349207618
+      potion_versee_5: -8471663309453077247
+      potion_versee_6: -6787894806637020204
+      potion_versee_7: -1033249854425757033
+      potion_versee_8: 7016140946663249603
+      potion_versee_9: 8982179736407681113
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
