@@ -5,14 +5,17 @@ using TMPro;
 // À mettre sur le Vendeur (qui a un Box Collider 2D en Is Trigger et un Audio Source).
 // Le jardinier arrive : le vendeur salue, parle, puis les boutons apparaissent.
 // Au choix : le vendeur offre l'objet, le jardinier le prend,
-// puis (après un délai réglable) le vendeur dit au revoir.
+// puis le vendeur dit au revoir. Ensuite il disparaît, le décor change
+// et la plante commence à pousser.
 public class DialogueVendeur : MonoBehaviour
 {
     [Header("Références")]
     public Animator animVendeur;          // l'Animator du Vendeur
+    public SpriteRenderer renduVendeur;   // le SpriteRenderer du Vendeur
     public TMP_Text texteDialogue;        // Texte_Dialogue
     public GameObject boutonPatience;     // Bouton_Patience
     public GameObject boutonPotion;       // Bouton_Potion
+    public Plante plante;                 // l'objet Plante
 
     [Header("Sons")]
     public AudioSource audioVendeur;      // l'Audio Source du Vendeur
@@ -20,6 +23,7 @@ public class DialogueVendeur : MonoBehaviour
     public AudioClip sonParle;            // parole
     public float dureeParle = 1f;         // durée de la parole, en secondes
     public AudioClip sonOffre;            // le vendeur tend l'objet
+    public float delaiSonOffre = 0f;      // retard du son d'offre, pour coller au geste
     public AudioClip sonPrise;            // le jardinier attrape l'objet
     public AudioClip sonAuRevoir;         // au revoir de la fin
 
@@ -33,7 +37,7 @@ public class DialogueVendeur : MonoBehaviour
     public float delaiPrendGraine = 0.75f;  // moment où le jardinier attrape la graine (depuis le début de l'offre)
     public float delaiPrendPotion = 1.0f;   // moment où le jardinier attrape la potion (depuis le début de l'offre)
     public float delaiAuRevoir = 2.5f;      // entre le geste du jardinier et le "au revoir" du vendeur
-    public float dureeAuRevoir = 1.5f;      // durée du "au revoir" avant de libérer le jardinier
+    public float dureeAuRevoir = 1.5f;      // durée du "au revoir" avant le changement de décor
 
     bool dejaDeclenche = false;
     GameObject joueur;
@@ -85,14 +89,13 @@ public class DialogueVendeur : MonoBehaviour
     {
         CacherDialogue();
         Progression.choix = "potion";
-        // Après l'échange, le jardinier reste bloqué : l'étape 7 chargera la scène suivante.
-        StartCoroutine(Echange("offrePotion", "prendPotion", delaiPrendPotion, false));
+        StartCoroutine(Echange("offrePotion", "prendPotion", delaiPrendPotion, true));
     }
 
     IEnumerator Echange(string triggerVendeur, string triggerJoueur, float delaiPrise, bool libererApres)
     {
         animVendeur.SetTrigger(triggerVendeur);
-        JouerVendeur(sonOffre);
+        StartCoroutine(JouerAvecDelai(sonOffre, delaiSonOffre));
 
         // le jardinier attrape l'objet au moment où le vendeur le tend
         yield return new WaitForSeconds(delaiPrise);
@@ -105,6 +108,11 @@ public class DialogueVendeur : MonoBehaviour
         JouerVendeur(sonAuRevoir);
 
         yield return new WaitForSeconds(dureeAuRevoir);
+
+        // le vendeur disparaît, le décor change et la plante commence à pousser
+        if (renduVendeur != null) renduVendeur.enabled = false;
+        if (plante != null) plante.Demarrer(Progression.choix);
+
         if (libererApres) BloquerJoueur(false);
     }
 
@@ -125,6 +133,13 @@ public class DialogueVendeur : MonoBehaviour
     void JouerVendeur(AudioClip son)
     {
         if (audioVendeur != null && son != null) audioVendeur.PlayOneShot(son);
+    }
+
+    // Joue un son sur l'Audio Source du Vendeur après un délai
+    IEnumerator JouerAvecDelai(AudioClip son, float delai)
+    {
+        yield return new WaitForSeconds(delai);
+        JouerVendeur(son);
     }
 
     // Joue un son sur l'Audio Source du Jardinier

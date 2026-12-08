@@ -1,0 +1,643 @@
+fileFormatVersion: 2
+guid: 3c323e1431ac5ec4cb67c04b16c217e0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4613375803992369431
+    second: tempete_0
+  - first:
+      213: 4424238958293797145
+    second: tempete_1
+  - first:
+      213: 2262836315221522770
+    second: tempete_2
+  - first:
+      213: 3772966583794010822
+    second: tempete_3
+  - first:
+      213: 2919713293371375301
+    second: tempete_4
+  - first:
+      213: 5419332963978290254
+    second: tempete_5
+  - first:
+      213: -5386788221712214590
+    second: tempete_6
+  - first:
+      213: 5974183257937615002
+    second: tempete_7
+  - first:
+      213: 6935863764088362500
+    second: tempete_8
+  - first:
+      213: 6366914834975678633
+    second: tempete_9
+  - first:
+      213: 5599459495248517660
+    second: tempete_10
+  - first:
+      213: -5375315262185808692
+    second: tempete_11
+  - first:
+      213: -1601025333340647544
+    second: tempete_12
+  - first:
+      213: -6740351504187882233
+    second: tempete_13
+  - first:
+      213: -3032512199978488707
+    second: tempete_14
+  - first:
+      213: -3060523770774921684
+    second: tempete_15
+  - first:
+      213: -6035331530164646625
+    second: tempete_16
+  - first:
+      213: 652411758986875515
+    second: tempete_17
+  - first:
+      213: 1190220312042233820
+    second: tempete_18
+  - first:
+      213: 8338541837161330814
+    second: tempete_19
+  - first:
+      213: 7956814614995912031
+    second: tempete_20
+  - first:
+      213: 2692913979275803891
+    second: tempete_21
+  - first:
+      213: -5834895092350635263
+    second: tempete_22
+  - first:
+      213: -6495214666976473298
+    second: tempete_23
+  - first:
+      213: 7339591937854027539
+    second: tempete_24
+  - first:
+      213: 6815518981595114000
+    second: tempete_25
+  - first:
+      213: 4898244043902994190
+    second: tempete_26
+  - first:
+      213: 4030820886393705386
+    second: tempete_27
+  - first:
+      213: -6115449527585259449
+    second: tempete_28
+  - first:
+      213: 8581994404026477422
+    second: tempete_29
+  - first:
+      213: -2680789113459318305
+    second: tempete_30
+  - first:
+      213: -1932257123603327684
+    second: tempete_31
+  - first:
+      213: 910101989612912191
+    second: tempete_32
+  - first:
+      213: -3611393856710882176
+    second: tempete_33
+  - first:
+      213: -7827295033435948430
+    second: tempete_34
+  - first:
+      213: -1504848653216012874
+    second: tempete_35
+  - first:
+      213: 840024319409272918
+    second: tempete_36
+  - first:
+      213: -7428088831384002771
+    second: tempete_37
+  - first:
+      213: -1588812943243547576
+    second: tempete_38
+  - first:
+      213: 7427720506751938631
+    second: tempete_39
+  - first:
+      213: 2384348492922351150
+    second: tempete_40
+  - first:
+      213: -3966721627176421437
+    second: tempete_41
+  - first:
+      213: -1543196108963940858
+    second: tempete_42
+  - first:
+      213: 1847120326690512348
+    second: tempete_43
+  - first:
+      213: 2938579859292186565
+    second: tempete_44
+  - first:
+      213: 7541213636811444294
+    second: tempete_45
+  - first:
+      213: -1713852927173321169
+    second: tempete_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tempete_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 327
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e617a3262ff9ffb0800000000000000
+      internalID: -4613375803992369431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tempete_1
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 327
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919cb8654ed066d30800000000000000
+      internalID: 4424238958293797145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tempete_2
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 327
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259f1a1c3a5376f10800000000000000
+      internalID: 2262836315221522770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tempete_3
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 327
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca06703e154c5430800000000000000
+      internalID: 3772966583794010822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tempete_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 218
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cef26165c7e48820800000000000000
+      internalID: 2919713293371375301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tempete_5
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 218
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44ad7d2e96553b40800000000000000
+      internalID: 5419332963978290254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tempete_6
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 218
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5d59c17a84e35b0800000000000000
+      internalID: -5386788221712214590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tempete_7
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 218
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a981570450098e250800000000000000
+      internalID: 5974183257937615002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tempete_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 109
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4069dfc7853214060800000000000000
+      internalID: 6935863764088362500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tempete_9
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 109
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0e3ed1f43db5850800000000000000
+      internalID: 6366914834975678633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tempete_10
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 109
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ad9746eb645bd40800000000000000
+      internalID: 5599459495248517660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tempete_11
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 109
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cccdda9af3b0765b0800000000000000
+      internalID: -5375315262185808692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tempete_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f44d121f308c9e0800000000000000
+      internalID: -1601025333340647544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tempete_13
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 0
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7058c93d4067572a0800000000000000
+      internalID: -6740351504187882233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tempete_14
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 0
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c6e37983a5ae5d0800000000000000
+      internalID: -3032512199978488707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tempete_15
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 0
+        width: 102
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e525888d5d685d0800000000000000
+      internalID: -3060523770774921684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: be73e473a34f16c46ab99cb8a6eb6c02
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":102.0,"y":109.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      tempete_0: -4613375803992369431
+      tempete_1: 4424238958293797145
+      tempete_10: 5599459495248517660
+      tempete_11: -5375315262185808692
+      tempete_12: -1601025333340647544
+      tempete_13: -6740351504187882233
+      tempete_14: -3032512199978488707
+      tempete_15: -3060523770774921684
+      tempete_2: 2262836315221522770
+      tempete_3: 3772966583794010822
+      tempete_4: 2919713293371375301
+      tempete_5: 5419332963978290254
+      tempete_6: -5386788221712214590
+      tempete_7: 5974183257937615002
+      tempete_8: 6935863764088362500
+      tempete_9: 6366914834975678633
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
